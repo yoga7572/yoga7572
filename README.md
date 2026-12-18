@@ -1,24 +1,31 @@
-<a href="https://yoga7572.github.io/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./dark.png">
-    <img width="100%" src="./light.png" alt="Hi, I’m Lamb. 你好，我是小羊。我做 AI 开发工具和 API 网关，也写小游戏。点击进入像素小站。">
-  </picture>
-</a>
+<a href="https://yoga7572.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="./art/home-night.svg"><img src="./art/home.svg" width="100%" alt="你好，我是小羊。AI 开发工具、API 网关和小游戏。进入像素小站"></picture></a>
 
-<p align="center">
-  <a href="https://yoga7572.github.io/#/about">About</a> ·
-  <a href="https://yoga7572.github.io/#/reading">Projects</a> ·
-  <a href="https://yoga7572.github.io/#/kitchen">Kitchen</a> ·
-  <a href="https://yoga7572.github.io/#/work">Chapters</a> ·
-  <a href="https://yoga7572.github.io/#/visitors">World</a>
-</p>
+<a href="https://github.com/search?q=is%3Apr+author%3Ayoga7572&amp;type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="./art/garden-night.svg"><img src="./art/garden.svg" width="100%" alt="GitHub 近一年贡献日历、活跃天数和历年公开 PR。查看全部公开 PR"></picture></a>
 
-[![小羊沿着时间轴散步。点击前往雪景版主页。](./walk.svg)](https://yoga7572.github.io/?weather=snow)
+<a href="https://yoga7572.github.io/#/work"><picture><source media="(prefers-color-scheme: dark)" srcset="./art/chapters-night.svg"><img src="./art/chapters.svg" width="100%" alt="2026 年项目时间轴"></picture></a>
+<a href="https://github.com/vika2603/magpie-insights/pull/1"><picture><source media="(prefers-color-scheme: dark)" srcset="./art/magpie-night.svg"><img src="./art/magpie.svg" width="100%" alt="12 月 18 日 · Magpie 主会话与子代理统计"></picture></a>
+<a href="https://github.com/yoga7572/otter-dash"><picture><source media="(prefers-color-scheme: dark)" srcset="./art/otter-night.svg"><img src="./art/otter.svg" width="100%" alt="12 月 3 日 · Otter Dash 水獭冒险"></picture></a>
+<a href="https://github.com/trueai-org/midjourney-proxy/pull/105"><picture><source media="(prefers-color-scheme: dark)" srcset="./art/proxy-night.svg"><img src="./art/proxy.svg" width="100%" alt="11 月 9 日 · Midjourney Proxy 参数解析"></picture></a>
+<a href="https://github.com/yoga7572/simready-fixup"><picture><source media="(prefers-color-scheme: dark)" srcset="./art/mesh-night.svg"><img src="./art/mesh.svg" width="100%" alt="10 月 7 日 · SimReady Fixup 三维网格"></picture></a>
 
-**一个主会话启动了几个子代理，今天到底用了多少 token？**
+<details>
+<summary>打开开发手记 · 一次任务，四个 PR</summary>
 
-我在 Magpie 的三个插件里追踪同一个问题。[上下文](https://github.com/zrtzrt/magpie-context/pull/2) 找回子线程，[Agent 办公室](https://github.com/QingJ01/magpie-agent-office/pull/11) 在日志轮换后接着统计，[洞察](https://github.com/vika2603/magpie-insights/pull/1) 把请求、用量和费用拆到每个子代理。
+一个主会话叫来几个子代理，今天到底用了多少 token？
 
-[SimReady Fixup](https://github.com/yoga7572/simready-fixup) · [Otter Dash](https://github.com/yoga7572/otter-dash) · [Midjourney Proxy #105](https://github.com/trueai-org/midjourney-proxy/pull/105)
+我先让 Magpie [刷新会话索引](https://github.com/zrtzrt/magpie-context/pull/1)，再从[按日期分开的日志](https://github.com/zrtzrt/magpie-context/pull/2)里找回子线程。日志轮换时，[Agent 办公室](https://github.com/QingJ01/magpie-agent-office/pull/11)要接着累计用量。最后，在[洞察](https://github.com/vika2603/magpie-insights/pull/1)里分别查看每个子代理的请求、用量和费用。
 
-<sub>Pixel site adapted from <a href="https://github.com/xinrui-z/xinrui-z.github.io">Xinrui Zhou</a>.</sub>
+</details>
+
+<details>
+<summary>打开小羊的抽屉 · 雪景、厨房和地球</summary>
+
+[![撑伞的小羊走过雪地](./walk.svg)](https://yoga7572.github.io/?weather=snow)
+
+[去厨房包饺子](https://yoga7572.github.io/#/kitchen) · [转动地球换一片天空](https://yoga7572.github.io/#/visitors) · [浏览所有项目](https://yoga7572.github.io/#/reading)
+
+</details>
+
+<a href="https://yoga7572.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="./art/end-night.svg"><img src="./art/end.svg" width="100%" alt="进入小羊的像素小站"></picture></a>
+
+<sub>Design adapted from <a href="https://github.com/xinrui-z/xinrui-z.github.io">Xinrui Zhou</a> · <a href="https://github.com/yoga7572/yoga7572/tree/codex/profile/studio">Source</a></sub>

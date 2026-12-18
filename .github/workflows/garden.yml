@@ -1,0 +1,26 @@
+name: Pixel garden
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 16 * * *'
+permissions:
+  contents: write
+concurrency: pixel-garden
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Render public activity
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node studio/render.mjs
+      - name: Publish changed calendars only
+        run: |
+          git add art/garden.svg art/garden-night.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh public activity calendar'
+          git push

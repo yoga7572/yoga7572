@@ -1,3 +1,5 @@
+<a href="https://yoga7572.github.io/"><img align="right" width="108" alt="小羊的像素小站" src="https://yoga7572.github.io/avatar.jpg"></a>
+
 # 你好，我是小羊 🐑
 
 我做 AI 开发工具和 API 网关，喜欢把日常遇到的问题变成可以复现的测试。

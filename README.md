@@ -1,4 +1,4 @@
-<a href="https://yoga7572.github.io/"><img align="right" width="108" alt="小羊的像素小站" src="https://yoga7572.github.io/avatar.jpg"></a>
+<a href="https://yoga7572.github.io/"><img align="right" width="108" alt="小羊的像素小站" src="https://raw.githubusercontent.com/yoga7572/yoga7572/codex/profile/lamb.png"></a>
 
 # 你好，我是小羊 🐑
 

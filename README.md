@@ -12,6 +12,8 @@ What should a reviewer catch? A generated lid passed the motion test, but the ge
 
 [01 · Lid collision](https://github.com/yoga7572/simready-fixup/blob/main/results/hy3d/REPORT.md) · [02 · Lost cavity](https://github.com/yoga7572/simready-fixup/blob/main/results/hy3d_closed/REPORT.md) · [All runs](https://github.com/yoga7572/simready-fixup/tree/main/results)
 
+Most of my 2026 commits are in private repositories from my previous job, where I led an AI video canvas: 667 pull requests merged in seven weeks.
+
 <a href="https://github.com/search?q=is%3Apr+author%3Ayoga7572&amp;type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="./art/garden-night.svg"><img src="./art/garden.svg" width="100%" alt="GitHub 近一年贡献日历、活跃天数和历年公开 PR。查看全部公开 PR"></picture></a>
 
 <a href="https://yoga7572.github.io/#/work"><picture><source media="(prefers-color-scheme: dark)" srcset="./art/chapters-night.svg"><img src="./art/chapters.svg" width="100%" alt="2026 年项目时间轴"></picture></a>

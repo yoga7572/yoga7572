@@ -50,7 +50,7 @@ for(const night of [false,true]){
  group(690,320,house,5)+group(776,324,pine,6)+group(658,346,pine,4)+group(8,324,pine,6)+group(64,346,pine,4)+group(123,366,sheep,4)+
  group(166,322,anim('walk',group(0,0,anim('one',sprite(frames[0]))+anim('two',sprite(frames[1]))+box(5,8,1,1)+box(8,8,1,1),4)));
  const landscape='<clipPath id="sky"><rect y="280" width="840" height="110"/></clipPath><g clip-path="url(#sky)">'+sky+'</g>';
- save('home',407,txt(4,32,'YOGA7572',25)+txt(833,32,night?'Night shift  /  Enter site >':'Day shift  /  Enter site >',17,1,ink,'end')+box(2,50,836,3)+portrait+txt(233,105,'A personal index',18)+txt(229,178,"Hi, I'm Lamb.",82,0)+txt(234,218,'AI tools, API gateways and tiny games.',23,2)+txt(234,256,'你好，我是小羊。写工具，也造一些好玩的东西。',22,2)+landscape+box(2,390,836,3)+many(42,i=>box(2+20*i,392,2,i%5?4:10)),night);
+ save('home',407,txt(4,32,'YOGA7572',25)+txt(833,32,night?'Night shift  /  Enter site >':'Day shift  /  Enter site >',17,1,ink,'end')+box(2,50,836,3)+portrait+txt(233,105,'Lambsmall Studio',18)+txt(229,178,"Hi, I'm Lamb.",82,0)+txt(234,218,'Building Murcott for coding agents.',23,2)+txt(234,256,'你好，我是小羊。在做多智能体协作工作台。',22,2)+landscape+box(2,390,836,3)+many(42,i=>box(2+20*i,392,2,i%5?4:10)),night);
  const chart=days.map(d=>`<g opacity="${[.095,.34,.55,.78,1][d.level]}">${box(23+d.col*15,150+d.row*15,12,12)}</g>`).join('');
  const months=days.filter(d=>d.date.endsWith('-01')&&d.col<52).map(d=>txt(23+d.col*15,139,new Date(d.date).toLocaleString('en-US',{month:'short',timeZone:'UTC'}),15)).join('');
  const metrics=[[total.toLocaleString('en-US'),'Contributions'],[active,'Active days'],[prs.total_count,'Public PRs *']].map(([v,k],i)=>txt(23+i*277,94,v,47,0)+txt(27+i*277+String(v).length*20+6,91,k,15)).join('');

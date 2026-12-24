@@ -1,4 +1,16 @@
-<a href="https://yoga7572.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="./art/home-night.svg"><img src="./art/home.svg" width="100%" alt="你好，我是小羊。AI 开发工具、API 网关和小游戏。进入像素小站"></picture></a>
+<a href="https://yoga7572.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="./art/home-night.svg"><img src="./art/home.svg" width="100%" alt="Hi, I’m yzj. Lambsmall Studio: Murcott and SimReady Fixup. Open the pixel site"></picture></a>
+
+### <img src="./art/fruit.svg" width="24" alt=""> [Murcott](https://github.com/yoga7572/murcott-workbench) · Open source · [v0.1.0](https://github.com/yoga7572/murcott-workbench/releases/tag/v0.1.0)
+
+I’m building **Murcott** at Lambsmall Studio, my one-person studio. It is a local workbench where one coding agent writes a change and another reviews the same commit. Both work from my original request, not from each other’s summary, and I decide what ships.
+
+It is early. The ledger, blind review and the browser page pass 369 tests. A full round with a real Claude Code and a real Codex has not completed yet: [#1](https://github.com/yoga7572/murcott-workbench/issues/1), [#2](https://github.com/yoga7572/murcott-workbench/issues/2).
+
+### [SimReady Fixup](https://github.com/yoga7572/simready-fixup) · Open experiment
+
+What should a reviewer catch? A generated lid passed the motion test, but the generated box was solid inside. I use MuJoCo to check both motion and geometry.
+
+[01 · Lid collision](https://github.com/yoga7572/simready-fixup/blob/main/results/hy3d/REPORT.md) · [02 · Lost cavity](https://github.com/yoga7572/simready-fixup/blob/main/results/hy3d_closed/REPORT.md) · [All runs](https://github.com/yoga7572/simready-fixup/tree/main/results)
 
 <a href="https://github.com/search?q=is%3Apr+author%3Ayoga7572&amp;type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="./art/garden-night.svg"><img src="./art/garden.svg" width="100%" alt="GitHub 近一年贡献日历、活跃天数和历年公开 PR。查看全部公开 PR"></picture></a>
 
